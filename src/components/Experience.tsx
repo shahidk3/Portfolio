@@ -13,8 +13,8 @@ const Experience: React.FC = () => {
 
   const handleResumeDownload = () => {
     const link = document.createElement('a');
-    link.href = 'PankajsCV.pdf'; // Place PankajsCV.pdf in the public folder
-    link.download = 'PankajsCV.pdf';
+    link.href = 'ShahidsCV.pdf'; // Place PankajsCV.pdf in the public folder
+    link.download = 'ShahidsCV.pdf';
     link.click();
   };
 
